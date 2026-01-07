@@ -1,0 +1,2 @@
+# Ferdaa
+Seni seviyorum 
